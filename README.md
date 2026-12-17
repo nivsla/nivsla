@@ -12,7 +12,7 @@
 
 ### `~/about`
 
-I'm Matheus, from Brazil.
+I'm Niv, from Brazil.
 
 Currently using Arch Linux. I like trying different distros, messing with window managers and configuring pretty much everything.
 
