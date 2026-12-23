@@ -1,8 +1,8 @@
  <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=145&color=0:101522,45:172c4c,100:315c4a&text=stormrei&fontSize=64&fontColor=edf2ff&fontAlignY=48"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=145&color=0:101522,45:172c4c,100:315c4a&text=Niv&fontSize=64&fontColor=edf2ff&fontAlignY=48"/>
 
   <p>
-    <code>matheus@arch</code> &nbsp; / &nbsp; <code>home</code>
+    <code>niv@arch</code> &nbsp; / &nbsp; <code>home</code>
   </p>
 </div>
 
